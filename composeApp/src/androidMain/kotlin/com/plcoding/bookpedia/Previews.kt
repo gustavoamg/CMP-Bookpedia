@@ -6,9 +6,10 @@ import com.plcoding.bookpedia.book.domain.Book
 import com.plcoding.bookpedia.core.presentation.book_list.BookListScreen
 import com.plcoding.bookpedia.core.presentation.book_list.BookListState
 
-val books = (1..100).map {
+
+private val books = (1..100).map {
     Book(
-        id = "it",
+        id = "$it",
         title = "Book Tiltle $it",
         imageUrl = "invalid",
         authors = listOf("Authors"),

@@ -4,4 +4,22 @@
     <string name="close_hint">Clear search</string>
     <string name="search_results">Search Results</string>
     <string name="favorites">Favorites</string>
+    <string name="no_search_results">No results found for your search.</string>
+    <string name="no_favorite_books">You don't have any favorite books yet.</string>
+    <string name="err_disk_full">Error: Disk is full.</string>
+    <string name="err_unknown">Error: Unknown.</string>
+    <string name="err_request_timeout">Error: Request timed out.</string>
+    <string name="err_too_many_requests">Error: Too many requests.</string>
+    <string name="err_no_internet">Error: No internet.</string>
+    <string name="err_server">Error: Server error.</string>
+    <string name="err_serialization">Error: Serialization error.</string>
+    <string name="book_cover">Book Cover</string>
+    <string name="ratings">Rating</string>
+    <string name="pages">Pages</string>
+    <string name="languages">Languages</string>
+    <string name="Synopsis">Synopsis</string>
+    <string name="description_unavailable">Description not available.</string>
+    <string name="go_back">Go Back</string>
+    <string name="mark_as_favorite">Mark as favorite</string>
+    <string name="remove_from_favorites">Remove from favorites</string>
 </resources>
